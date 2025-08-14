@@ -13,7 +13,7 @@ pipeline {
                 // Jenkins clones the repo automatically
             }
         }
-
+    
         stage('Build Docker Image') {
             steps {
                 script {
